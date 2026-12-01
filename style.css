@@ -47,16 +47,77 @@ vav a {
 
 .button {
     display: inline-block;
-    background-color: 3882f6;
-    
+    background-color: #3882f6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
 
+.services h2 {
+    padding: 60px 10%;
+    text-align: cente;
+}
 
+.services h2 {
+    margin-bottom: 30px;
+}
 
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 
+.card {
+    border: 3px solid #3882f6;
+    border-radius: 10px;
+    padding: 40px 20px;
+    width: 200px;
+}
 
+.contact {
+    background-color: #e5e7eb;
+    text-align: center;
+    padding: 50px 20px;
+}
 
+footer {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
 
+/*Mobile Responsive Design */
+@media ?(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
 
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 
+    .hero {
+        padding: 60px 8%;
+        text-align: center;
+    }
 
+    .hero {
+        font-size: 30px;
+    }
 
+    .cords {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        wifth: 100%;
+        max-width: 300px;
+    }
+}
